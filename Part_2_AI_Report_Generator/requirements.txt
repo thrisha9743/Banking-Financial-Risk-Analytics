@@ -1,0 +1,8 @@
+
+streamlit
+pandas
+openpyxl
+ollama
+python-docx
+matplotlib
+reportlab

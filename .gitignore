@@ -8,3 +8,10 @@ venv/
 .DS_Store
 Thumbs.db
 Python/output/*.csv
+
+
+
+
+
+  Local URL: http://localhost:8502
+  Network URL: http://10.10.62.86:8502
